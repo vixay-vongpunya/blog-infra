@@ -1,0 +1,11 @@
+/app/alb-asg/*.bat
+**/.terraform/*
+
+*.tfstate
+*.tfstate.*
+
+*.tfvars
+*.tfvars.json
+
+crash.log
+*.plan 
